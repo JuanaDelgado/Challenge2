@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Challenge2</string>
+
+    <!--Profile-->
+    <string name="profile_nombre">Martin</string>
+    <string name="profile_profesion">UI UX DESIGN</string>
+    <string name="label_email">E-Mail Address</string>
+    <string name="placeholder_email">xxx@gmail.com</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="placeholder_phone">+5493123135</string>
+    <string name="label_web">Web Site</string>
+    <string name="placeholder_web">www.google.com</string>
+    <string name="label_password">Password</string>
+    <string name="placeholder_password">xxxxxxxxxxxxxxx</string>
+
+    <!--Footer-->
+    <string name="footer_product">Product</string>
+    <string name="footer_search">Search</string>
+    <string name="footer_shop">Shop</string>
+    <string name="footer_cart">Cart</string>
+    <string name="footer_profile">Profile</string>
+
+    <!--ItemDetail-->
+    <string name="item_size">Select size</string>
+    <string name="item_count">Count of producy</string>
+    <string name="item_label">Label</string>
+    <string name="item_placeholder">Input</string>
+
+    <!--Botones-->
+    <string name="button_back">Back</string>
+    <string name="button_buy">Buy</string>
+    <string name="button_favourite">Add to favourite</string>
+
+    <!--Product-->
+    <string name="product_name">Leather boots</string>
+    <string name="product_price">27,5$</string>
+    <string name="product_description">Great warm shoes from the artificial leather. You can buy this model only in our shop</string>
+
+    <!--NavDrawer-->
+    <string name="title">Title</string>
+    <string name="section_header">Section Header</string>
+    <string name="shop_list">Shop list</string>
+    <string name="favourites">Favourites</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+
+    <!--Settings-->
+    <string name="account_settings">Account Settings</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="password">Change password</string>
+    <string name="notifications">Push notifications</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="more">More</string>
+    <string name="about_us">About us</string>
+    <string name="policy">Privacy policy</string>
+    <string name="terms_conditions">Terms and conditions</string>
+</resources>
